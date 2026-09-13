@@ -1,36 +1,61 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌐 Sandhya Bettari - Portfolio
 
-## Getting Started
+Welcome to my personal portfolio website!  
+This portfolio showcases my skills, projects, certifications, and experience as an Information Technology student.
 
-First, run the development server:
+## 👩‍💻 About Me
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+I am an Information Technology undergraduate passionate about web development, programming, and creating innovative digital solutions. I enjoy learning new technologies and building practical projects.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Skills
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Programming:** C, Python, Java, Data Structures
+- **Web Development:** HTML, CSS, JavaScript
+- **Database:** MySQL
+- **Frameworks & Backend:** Node.js, Express.js
+- **Design:** Canva, Adobe Photoshop
+- **Tools:** MS Word, PowerPoint, Excel
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🚀 Projects
 
-## Learn More
+### 🛍️ Style Cart
+A responsive e-commerce clothing website with product listing, search functionality, and shopping cart features.
 
-To learn more about Next.js, take a look at the following resources:
+**Technologies:** HTML, CSS, JavaScript
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 🚗 PrimeRide
+A full-stack car rental web application that allows users to book cars based on their requirements.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+**Technologies:** HTML, CSS, JavaScript, Node.js, Express.js, MySQL
 
-## Deploy on Vercel
+### 🖥️ Personal Portfolio
+A modern responsive portfolio website showcasing my skills, projects, certificates, and contact information.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**Technologies:** Next.js, Tailwind CSS, JavaScript
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🏆 Certifications
+
+- Java Certification – INTERNPE
+- Java Certification – Scaler
+- HTML Certification – Programiz
+- Artificial Intelligence Workshop
+- National Level Technical Fest – JIJNASA
+
+## 🎓 Education
+
+**B.Tech – Information Technology**  
+Bhoj Reddy Engineering College for Women, Hyderabad
+
+## 📫 Contact
+
+- **Email:** bettarisandhya@gmail.com
+- **GitHub:** https://github.com/sandhya9186
+- **LinkedIn:** Add your LinkedIn profile link here
+
+## 🌐 Live Portfolio
+
+👉 Add your deployed portfolio URL here
+
+---
+
+⭐ If you like my portfolio, feel free to explore my projects and connect with me!
